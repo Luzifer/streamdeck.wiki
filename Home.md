@@ -4,6 +4,15 @@
 - Access to `/dev/hidraw*` for StreamDeck control
 - Access to `/dev/uinput` for `key_press` action
 
+### udev configuration
+
+In order to be able to access the StreamDeck as a user and use the `key_press` action you need to have access to above mentioned devices. This can for example be achieved with this configuration placed into `/etc/udev/rules.d/99-streamdeck.rules`:
+
+```
+ACTION=="add", ATTRS{idVendor}=="0fd9", MODE="0666", GROUP="users"
+KERNEL=="uinput", MODE="0666"
+```
+
 ## Building
 To build the tool you will need to have a working Go development environment.
 
