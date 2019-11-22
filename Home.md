@@ -151,3 +151,15 @@ display:
     # Optional: int, number of seconds to refresh the icon after
     interval: 5 # if set to 0 or left out, refresh is disabled
 ```
+
+### `image`
+
+This display will load and display an image.
+
+```yaml
+display:
+  type: image
+  attributes:
+    # Required: string, path to a background image
+    path: /home/myuser/.config/streamdeck/images/date_bg.png
+```
