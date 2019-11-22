@@ -111,3 +111,43 @@ This action will toggle the display brightness between `0` and the previous valu
 actions:
   - type: toggle_display
 ```
+
+## Display modules
+
+Currently these `type`s of `display`s are supported:
+
+### `color`
+
+This display will show a uniform color on the icon.
+
+```yaml
+display:
+  type: color
+  attributes:
+    # Optional: string, name of a pre-defined color
+    color: blue
+    # Optional: array of int, RGBA color values (4 values, each 0-255)
+    rgba: [0xff, 0x0, 0x0, 0xff]
+```
+
+### `exec`
+
+This display will execute a command and display the result on the icon.
+
+```yaml
+display:
+  type: exec
+  attributes:
+    # Optional: int, number of pixels to leave as a border
+    border: 5
+    # Optional: array of int, RGBA color values (4 values, each 0-255)
+    color: [0xff, 0x0, 0x0, 0xff]
+    # Required: array of strings, command to execute
+    command: ["/usr/bin/date", "+%H:%M:%S"]
+    # Optional: float, maximum size of the font (font-size is automatically adjusted to fit the text)
+    font-size: 20.0
+    # Optional: string, path to a background image
+    image: /home/myuser/.config/streamdeck/images/date_bg.png
+    # Optional: int, number of seconds to refresh the icon after
+    interval: 5 # if set to 0 or left out, refresh is disabled
+```
