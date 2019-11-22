@@ -9,7 +9,7 @@
 In order to be able to access the StreamDeck as a user and use the `key_press` action you need to have access to above mentioned devices. This can for example be achieved with this configuration placed into `/etc/udev/rules.d/99-streamdeck.rules`:
 
 ```
-ACTION=="add", ATTRS{idVendor}=="0fd9", MODE="0666", GROUP="users"
+ACTION=="add", ATTRS{idVendor}=="0fd9", MODE="0666"
 KERNEL=="uinput", MODE="0666"
 ```
 
