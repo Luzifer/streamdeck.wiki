@@ -161,6 +161,9 @@ display:
     interval: 5 # if set to 0 or left out, refresh is disabled
 ```
 
+The command may return JSON on its `stdout` and overwrite the attributes mentioned above (except `command` and `interval`):  
+`{"text":"28%", "color":[0, 255, 0, 255]}`
+
 ### `image`
 
 This display will load and display an image.
