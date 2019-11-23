@@ -30,6 +30,8 @@ The config consists of a general part you need to supply:
 default_brightness: 20
 # Page to display on start
 default_page: default
+# Optional: Time to display off (0s or leave out for no timeout)
+display_off_time: 5m
 # Font to use when rendering buttons with text (must be a local path to a TTF file!)
 render_font: /usr/share/fonts/TTF/Roboto-Regular.ttf
 ```
