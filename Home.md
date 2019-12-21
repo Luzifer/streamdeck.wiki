@@ -26,6 +26,8 @@ The tool expects to get a configuration file in YAML format.
 The config consists of a general part you need to supply:
 
 ```yaml
+# Automatically reload on config changes
+auto_reload: true
 # Brightness to set on start (0-100)
 default_brightness: 20
 # Page to display on start
