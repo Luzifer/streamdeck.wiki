@@ -71,8 +71,17 @@ This action will call any command on the system specified and detach from it (th
 actions:
   - type: exec
     attributes:
+      # Optional: bool, attach to STDERR of process
+      attach_stderr: true
+      # Optional: bool, attach to STDOUT of process
+      attach_stdout: true
       # Required: array of strings, command to execute
       command: ["/usr/bin/bash", "-c", "echo 'Hi there!'"]
+      # Optional: map string to string, environment variables to set
+      env:
+        MYVAR: "myvalue"
+      # Optional: bool, wait for command to finish (default: false)
+      wait: true
 ```
 
 ### `key_press`
