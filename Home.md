@@ -184,6 +184,9 @@ display:
     color: [0xff, 0x0, 0x0, 0xff]
     # Required: array of strings, command to execute
     command: ["/usr/bin/date", "+%H:%M:%S"]
+    # Optional: map string to string, environment variables to set
+    env:
+      MYVAR: "myvalue"
     # Optional: float, maximum size of the font (font-size is automatically adjusted to fit the text)
     font-size: 20.0
     # Optional: string, path to a background image
