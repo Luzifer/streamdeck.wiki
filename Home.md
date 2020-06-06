@@ -101,7 +101,7 @@ actions:
       # Optional: boolean, whether to activate `alt` during key presses
       mod_alt: false
       # Optional: boolean, whether to activate `ctrl` during key presses
-      mod_ctrl: true
+      mod_ctrl: false
       # Optional: boolean, whether to activate `shift` during key presses
       mod_shift: false
 ```
