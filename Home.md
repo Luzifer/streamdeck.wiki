@@ -111,7 +111,7 @@ You can get the key codes using the tool `evtest`, selecting your keyboard and p
 As an example when your keyboard is `event8` to get the codes for typing "hello":
 
 ```console
-# sudo evtest /dev/input/event8 EV_KEY | grep 'EV_KEY.*value 1'
+# sudo evtest /dev/input/event8 | grep 'EV_KEY.*value 1'
 Event: time 1591456231.768213, type 1 (EV_KEY), code 35 (KEY_H), value 1
 hEvent: time 1591456231.832260, type 1 (EV_KEY), code 18 (KEY_E), value 1
 eEvent: time 1591456231.984229, type 1 (EV_KEY), code 38 (KEY_L), value 1
