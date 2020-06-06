@@ -205,4 +205,6 @@ display:
   attributes:
     # Required: string, path to a background image
     path: /home/myuser/.config/streamdeck/images/date_bg.png
+    # Optional: string, URL to fetch the image from (will only be fetched if path is unset)
+    url: "https://example.com/myimage.png"
 ```
