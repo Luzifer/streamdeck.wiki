@@ -94,7 +94,9 @@ actions:
     attributes:
       # Optional: string, time to wait between key presses
       delay: 1s
-      # Required: array of strings, keys to press in order
+      # Required: array of int, key codes to press in order
+      key_codes: [35, 18, 38, 38, 24]
+      # DEPRECATED: array of strings, keys to press in order
       keys: ["c"]
       # Optional: boolean, whether to activate `alt` during key presses
       mod_alt: false
@@ -103,6 +105,8 @@ actions:
       # Optional: boolean, whether to activate `shift` during key presses
       mod_shift: false
 ```
+
+You can get the key codes using the tool `evtest`, selecting your keyboard and pressing the corresponding keys or looking them up in the [kernel key list](https://github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-codes.h) (all defines starting with `KEY_`).
 
 ### `page`
 
