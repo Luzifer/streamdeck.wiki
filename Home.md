@@ -45,7 +45,8 @@ pages:
 
   default:
     keys:
-      - display:
+      0:
+        display:
           type: image
           attributes:
             path: /home/myuser/.config/streamdeck/images/lock.png
