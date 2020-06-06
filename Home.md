@@ -45,7 +45,7 @@ pages:
 
   default:
     keys:
-      0:
+      0: # Number of the key (0 = first, 31 = last on a XL, 14 = last on an Original)
         display:
           type: image
           attributes:
