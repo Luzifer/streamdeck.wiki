@@ -108,6 +108,19 @@ actions:
 
 You can get the key codes using the tool `evtest`, selecting your keyboard and pressing the corresponding keys or looking them up in the [kernel key list](https://github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-codes.h) (all defines starting with `KEY_`).
 
+As an example when your keyboard is `event8` to get the codes for typing "hello":
+
+```console
+# sudo evtest /dev/input/event8 EV_KEY | grep 'EV_KEY.*value 1'
+Event: time 1591456231.768213, type 1 (EV_KEY), code 35 (KEY_H), value 1
+hEvent: time 1591456231.832260, type 1 (EV_KEY), code 18 (KEY_E), value 1
+eEvent: time 1591456231.984229, type 1 (EV_KEY), code 38 (KEY_L), value 1
+lEvent: time 1591456232.120230, type 1 (EV_KEY), code 38 (KEY_L), value 1
+lEvent: time 1591456232.273392, type 1 (EV_KEY), code 24 (KEY_O), value 1
+oEvent: time 1591456233.792516, type 1 (EV_KEY), code 29 (KEY_LEFTCTRL), value 1
+Event: time 1591456234.096658, type 1 (EV_KEY), code 46 (KEY_C), value 1
+```
+
 ### `page`
 
 This action will switch to another page using its name.
