@@ -28,6 +28,7 @@ The config consists of a general part you need to supply:
 ```yaml
 # Automatically reload on config changes
 auto_reload: true
+
 # Optional: int, how much border to give captions in px
 caption_border: 5
 # Optional: array of int, RGBA color values (4 values, each 0-255)
@@ -38,6 +39,7 @@ caption_font: /usr/share/fonts/TTF/Roboto-Bold.ttf
 caption_font_size: 10.0
 # Optional: string, where to place captions (bottom / top)
 caption_position: bottom
+
 # Brightness to set on start (0-100)
 default_brightness: 20
 # Page to display on start
