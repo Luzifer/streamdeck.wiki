@@ -134,6 +134,26 @@ actions:
       name: second
 ```
 
+### `pulsevolume` (Linux only)
+
+This action supports volume and mute control for PulseAudio setups.
+
+```yaml
+actions:
+  - type: pulsevolume
+    attributes:
+      # Required: string, type of the device to control (input / sink / source)
+      device: input
+      # Required: string, regular expression to match the name of the device
+      match: '^Spotify'
+      # Optional: string, state of mute to set (toggle / true / false)
+      mute: toggle
+      # Optional: float, adjustment of the volume to current volume (percent 0-150)
+      change_volume: -5
+      # Optional: float, adjustment of the volume in absolute percentage (0-150)
+      set_volume: 22
+```
+
 ### `reload`
 
 This action will reload the config and switch back to the default page.
@@ -210,4 +230,26 @@ display:
     path: /home/myuser/.config/streamdeck/images/date_bg.png
     # Optional: string, URL to fetch the image from (will only be fetched if path is unset)
     url: "https://example.com/myimage.png"
+```
+
+### `pulsevolume` (Linux only)
+
+This action supports displaying device state / volume for PulseAudio devices.
+
+```yaml
+display:
+  type: pulsevolume
+  attributes:
+    # Optional: int, number of pixels to leave as a border
+    border: 5
+    # Optional: array of int, RGBA color values (4 values, each 0-255)
+    color: [0xff, 0x0, 0x0, 0xff]
+    # Required: string, type of the device to control (input / sink / source)
+    device: input
+    # Required: string, regular expression to match the name of the device
+    match: '^Spotify'
+    # Optional: float, maximum size of the font (font-size is automatically adjusted to fit the text)
+    font-size: 20.0
+    # Optional: int, number of seconds to refresh the icon after
+    interval: 5 # if set to 0 or left out, refresh is disabled
 ```
