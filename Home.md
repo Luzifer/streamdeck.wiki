@@ -251,5 +251,5 @@ display:
     # Optional: float, maximum size of the font (font-size is automatically adjusted to fit the text)
     font-size: 20.0
     # Optional: int, number of seconds to refresh the icon after
-    interval: 5 # if set to 0 or left out, refresh is disabled
+    interval: 5 # if left out, refresh is set to 1s
 ```
