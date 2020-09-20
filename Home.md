@@ -56,6 +56,8 @@ And a part configuring the different pages and keys on the pages:
 pages:
 
   default:
+    overlay: otherpage # Optional: string, put defined keys over current page
+    underlay: otherpage # Optional: string, put defined keys under current page
     keys:
       0: # Number of the key (0 = first, 31 = last on a XL, 14 = last on an Original)
         display:
