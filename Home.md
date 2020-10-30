@@ -168,13 +168,13 @@ actions:
       set_volume: 22
 ```
 
-### `reload`
+### `reload_config`
 
 This action will reload the config and switch back to the default page.
 
 ```yaml
 actions:
-  - type: reload
+  - type: reload_config
 ```
 
 ### `toggle_display`
