@@ -146,7 +146,7 @@ actions:
     attributes:
       # Optional: string, name of the target page as defined in config
       name: second
-      # Optional: int, relative move in the page-history for N steps
+      # Optional: int, move back in the page-history for N steps
       relative: 1
 ```
 
