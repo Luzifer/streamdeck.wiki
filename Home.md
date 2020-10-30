@@ -144,8 +144,10 @@ This action will switch to another page using its name.
 actions:
   - type: page
     attributes:
-      # Required: string, name of the target page as defined in config
+      # Optional: string, name of the target page as defined in config
       name: second
+      # Optional: int, relative move in the page-history for N steps
+      relative: 1
 ```
 
 ### `pulsevolume` (Linux only)
