@@ -219,7 +219,7 @@ display:
     # Optional: string, caption to render onto the button (see global options)
     caption: My Button
     # Optional: array of int, RGBA color values (4 values, each 0-255)
-    color: [0xff, 0x0, 0x0, 0xff]
+    rgba: [0xff, 0x0, 0x0, 0xff]
     # Required: array of strings, command to execute
     command: ["/usr/bin/date", "+%H:%M:%S"]
     # Optional: map string to string, environment variables to set
