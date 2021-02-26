@@ -273,3 +273,27 @@ display:
     # Optional: int, number of seconds to refresh the icon after
     interval: 5 # if left out, refresh is set to 1s
 ```
+
+### `text`
+
+This display will display a simple text styable through attributes
+
+```yaml
+display:
+  type: text
+  attributes:
+    # Optional: int, number of pixels to leave as a border
+    border: 5
+    # Optional: string, caption to render onto the button (see global options)
+    caption: My Button
+    # Optional: array of int, RGBA color values (4 values, each 0-255)
+    rgba: [0xff, 0x0, 0x0, 0xff]
+    # Optional: float, maximum size of the font (font-size is automatically adjusted to fit the text)
+    font-size: 20.0
+    # Optional: string, path to a background image
+    image: /home/myuser/.config/streamdeck/images/date_bg.png
+    # Optional: int, number of seconds to refresh the icon after
+    interval: 5 # if set to 0 or left out, refresh is disabled
+    # Required: string
+    text: 'text'
+```
