@@ -119,6 +119,8 @@ actions:
       mod_ctrl: false
       # Optional: boolean, whether to activate `shift` during key presses
       mod_shift: false
+      # Optional: boolean, whether to activate `meta` (also known as `mod4` or `win`) during key presses
+      mod_meta: false
 ```
 
 You can get the key codes using the tool `evtest`, selecting your keyboard and pressing the corresponding keys or looking them up in the [kernel key list](https://github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-codes.h) (all defines starting with `KEY_`).
