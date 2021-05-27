@@ -246,6 +246,8 @@ This display will load and display an image.
 display:
   type: image
   attributes:
+    # Optional: string, caption to render onto the button (see global options)
+    caption: My Button
     # Required: string, path to a background image
     path: /home/myuser/.config/streamdeck/images/date_bg.png
     # Optional: string, URL to fetch the image from (will only be fetched if path is unset)
