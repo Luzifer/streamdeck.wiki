@@ -286,6 +286,8 @@ This display will display a simple text styable through attributes
 display:
   type: text
   attributes:
+    # Optional: array of int, RGBA color values (4 values, each 0-255)
+    background_color: [0xff, 0x0, 0x0, 0xff] # You can use an alpha < 0xff but that might lead to text distortion
     # Optional: int, number of pixels to leave as a border
     border: 5
     # Optional: string, caption to render onto the button (see global options)
