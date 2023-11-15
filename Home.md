@@ -18,7 +18,7 @@ KERNEL=="uinput", MODE="0666"
 ## Building
 To build the tool you will need to have a working Go development environment.
 
-- Most easy way is just to `go get -u github.com/Luzifer/streamdeck/cmd/streamdeck` the application.
+- Most easy way is just to `go install github.com/Luzifer/streamdeck/cmd/streamdeck@latest` the application.
 - Alternatively you can download the source and execute a `go build` inside the `cmd/streamdeck` directory. This will provide you with a `streamdeck` binary in said directory.
 
 # Configuration
