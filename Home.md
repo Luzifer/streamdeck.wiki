@@ -1,8 +1,8 @@
 # Installation
 ## System requirements
-- Linux with installed `hidapi` library
-  - Archlinux: `pacman -S hidapi`
-  - Ubuntu: `apt-get install libhidapi-dev`
+- Linux with installed `hidapi` and `libudev` library
+  - Archlinux: `pacman -S hidapi libudev.so`
+  - Ubuntu: `apt-get install libhidapi-dev libudev-dev`
 - Access to `/dev/hidraw*` for StreamDeck control
 - Access to `/dev/uinput` for `key_press` action
 
