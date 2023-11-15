@@ -11,8 +11,10 @@
 In order to be able to access the StreamDeck as a user and use the `key_press` action you need to have access to above mentioned devices. This can for example be achieved with this configuration placed into `/etc/udev/rules.d/99-streamdeck.rules`:
 
 ```
-ACTION=="add", ATTRS{idVendor}=="0fd9", MODE="0666"
-KERNEL=="uinput", MODE="0666"
+# Allow users to access the /dev/hidraw* devices when added by an Elgato device
+ACTION=="add", ATTRS{idVendor}=="0fd9", MODE="0660", GROUP="users"
+# Allow users to access uinput (required for Streamdeck)
+SUBSYSTEM=="misc", KERNEL=="uinput", MODE="0660", GROUP="users"
 ```
 
 After adding the file either reboot once to have them applied or reload the udev rules using this command:
