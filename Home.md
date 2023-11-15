@@ -15,6 +15,12 @@ ACTION=="add", ATTRS{idVendor}=="0fd9", MODE="0666"
 KERNEL=="uinput", MODE="0666"
 ```
 
+After adding the file either reboot once to have them applied, re-plug the StreamDeck (does not apply the `uinput` rules) or reload the udev rules using this command:
+
+```console
+# udevadm control --reload-rules && udevadm trigger
+```
+
 ## Building
 To build the tool you will need to have a working Go development environment.
 
