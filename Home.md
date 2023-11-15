@@ -1,6 +1,6 @@
 # Installation
 ## System requirements
-- Linux with installed `hidapi` library
+- Linux with installed `hidapi` library (Ubuntu: install `libhidapi-dev`)
 - Access to `/dev/hidraw*` for StreamDeck control
 - Access to `/dev/uinput` for `key_press` action
 
