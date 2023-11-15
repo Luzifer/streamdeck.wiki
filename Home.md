@@ -15,7 +15,7 @@ ACTION=="add", ATTRS{idVendor}=="0fd9", MODE="0666"
 KERNEL=="uinput", MODE="0666"
 ```
 
-After adding the file either reboot once to have them applied, re-plug the StreamDeck (does not apply the `uinput` rules) or reload the udev rules using this command:
+After adding the file either reboot once to have them applied or reload the udev rules using this command:
 
 ```console
 # udevadm control --reload-rules && udevadm trigger
